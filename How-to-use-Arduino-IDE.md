@@ -1,5 +1,5 @@
 This wiki explains how to use the Arduino IDE to upload a sketch with the correct USB VID and PID.
-When using Visual Studio with the Visual Micro extension these IDs are set automaticly, because the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt) files is used.
+When using Visual Studio with the Visual Micro extension these IDs are set automatically, because the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt) files is used.
 Unfortunately, this file is not supported by Arduino IDE and there is no similar simple solution for the problem.
 Therefore we have to manually configure a new hardware specification.
 

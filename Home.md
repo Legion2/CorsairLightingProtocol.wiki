@@ -1,4 +1,5 @@
 Welcome to the CorsairLightingProtocol wiki!
 
-Currently there is only one entry:
+Table of Content:
 - [[How to use Arduino IDE|How-to-use-Arduino-IDE]]
+- [[Troubleshooting|Troubleshooting]]

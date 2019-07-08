@@ -1,0 +1,28 @@
+Arduino Uno and Arduino Mega are based on an **ATmega328** and **ATmega16U2**, yes two microcontroller on one board. The ATmega328 does not handle the USB communication on the Arduino boards, the ATmega16U2 handle the communication. The sketch you upload, is uploaded to the ATmega328, so you can't change what the ATmega16U2 is doing. But that is important for this library. This library needs control over the USB communication in such a way that:
+ 1. VID and PID can be changed
+ 2. new USB Endpoint can be defined
+ 3. HID Reports can be send and received
+Nothing of that can be done with the normal Arduino Uno and Mega, because you can not program the ATmega16U2.
+
+To change this [HoodLoader2](https://github.com/NicoHood/HoodLoader2) must be used.
+HoodLoader2 is a bootloader to reprogram the ATmega16U2.
+
+**If anything goes wrong while burning the HoodLoader2 bootloader you can 'brick' your Arduino. It's up to you to decide what to do with your Arduino.**
+
+### Setup HoodLoader2 on Arduino
+1. follow [the instructions](https://github.com/NicoHood/HoodLoader2/wiki/Hardware-Installation) carefully to install HoodLoader2
+1. read [how to use reset with HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
+1. read [how to upload sketches using HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Uploading-programs)
+
+### Upload the Sketches
+1. open `example/HoodLoader2UnoMegaController/HoodLoader2UnoMegaController.ino` in **Visual Studio**
+1. select `HoodLoader2 Uno` / `HoodLoader2 Mega 2560` in boards menu
+1. hit upload to upload `HoodLoader2UnoMegaController.ino` to the IO MCU
+1. open `example/HoodLoader2CLPBridge/HoodLoader2CLPBridge.ino` in **Visual Studio**
+1. select `HoodLoader2 16u2` in boards menu
+1. hit upload to upload `HoodLoader2CLPBridge.ino` to the 16u2
+
+### Troubleshooting
+#### Upload problem?
+Short the reset pin twice to enter bootloader mode manually as described [here](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset).
+Then retry uploading with the new COM port.

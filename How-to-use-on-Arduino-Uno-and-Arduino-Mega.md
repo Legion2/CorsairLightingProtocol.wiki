@@ -17,12 +17,19 @@ HoodLoader2 is a bootloader to reprogram the ATmega16U2.
 ### Upload the Sketches
 1. open `example/HoodLoader2UnoMegaController/HoodLoader2UnoMegaController.ino` in **Visual Studio**
 1. select `HoodLoader2 Uno` / `HoodLoader2 Mega 2560` in boards menu
+1. select the COM port of your arduino
 1. hit upload to upload `HoodLoader2UnoMegaController.ino` to the IO MCU
 1. open `example/HoodLoader2CLPBridge/HoodLoader2CLPBridge.ino` in **Visual Studio**
 1. select `HoodLoader2 16u2` in boards menu
+1. select the COM port of your arduino
 1. hit upload to upload `HoodLoader2CLPBridge.ino` to the 16u2
 
 ### Troubleshooting
 #### Upload problem?
 Short the reset pin twice to enter bootloader mode manually as described [here](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset).
 Then retry uploading with the new COM port.
+
+#### Why does the COM port changes?
+If you upload to the 16u2 the USB IDs of the arduino changes and the board will get a new COM port.
+The COM port will be the same for the same USB IDs.
+The USB IDs include VID, PID and Serial Number.

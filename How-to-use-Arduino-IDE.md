@@ -9,8 +9,8 @@ In case of Arduino Uno or Mega with Hoodloader, `HoodLoader2` is the vendor.
 1. Open the `boards.txt` file located in this directory and find the definition of your board.
 You can find you board by the display name.
 1. Copy the whole definition of the board (with all configuration options).
-In case of a Arduino Uno or Mega use the "HoodLoader2atmega16u2".
-For a "SparkFun Pro Micro" the whole definition it looks like this:
+In case of a Arduino Uno or Mega use the board "HoodLoader2atmega16u2".
+For example the whole definition of a "SparkFun Pro Micro" looks like this:
 ```
 ################################################################################
 ################################## Pro Micro ###################################

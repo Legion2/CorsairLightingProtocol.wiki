@@ -5,9 +5,11 @@ Therefore we have to manually configure a new hardware specification.
 
 1. Open Arduino IDE > File > Preferences, click on the `...preferences.txt` link at the bottom of the window (the explorer should open the directory)
 1. Navigate from that directory to `packages/{vendor}/hardware/{architecture}/{version}/` of the board you want to upload to.
+In case of Arduino Uno or Mega with Hoodloader, `HoodLoader2` is the vendor.
 1. Open the `boards.txt` file located in this directory and find the definition of your board.
 You can find you board by the display name.
 1. Copy the whole definition of the board (with all configuration options).
+In case of a Arduino Uno or Mega use the "HoodLoader2atmega16u2".
 For a "SparkFun Pro Micro" the whole definition it looks like this:
 ```
 ################################################################################

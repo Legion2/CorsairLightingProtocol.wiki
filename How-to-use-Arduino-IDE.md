@@ -7,9 +7,9 @@ Therefore we have to manually configure a new hardware specification.
 1. Navigate from that directory to `packages/{vendor}/hardware/{architecture}/{version}/` of the board you want to upload to.
 In case of Arduino Uno or Mega with Hoodloader, `HoodLoader2` is the vendor.
 1. Open the `boards.txt` file located in this directory and find the definition of your board.
-You can find you board by the display name.
+You can find your board by the display name.
 1. Copy the whole definition of the board (with all configuration options).
-In case of a Arduino Uno or Mega use the board "HoodLoader2atmega16u2".
+In case of an Arduino Uno or Mega use the board with id "HoodLoader2atmega16u2".
 For example the whole definition of a "SparkFun Pro Micro" looks like this:
 ```
 ################################################################################
@@ -64,9 +64,11 @@ promicro.menu.cpu.16MHzatmega32U4.build.f_cpu=16000000L
 promicro.menu.cpu.16MHzatmega32U4.bootloader.extended_fuses=0xCB
 promicro.menu.cpu.16MHzatmega32U4.bootloader.file=caterina/Caterina-promicro16.hex
 ```
-5. create a new file named `boards.local.txt` in the same directory and paste in the definition you just copied.
-1. Now edit this file and change the board ID of the definition. The board ID is the prefix in every property name.
-For Example in `promicro.name=SparkFun Pro Micro`, `promicro` is the board ID and we can change it in every line to `promicroclp`.
+5. Create a new file named `boards.local.txt` in the same directory and paste in the definition you just copied.
+1. Now edit this file and change the board ID of the definition.
+The board ID is the prefix in every property name.
+For example in `promicro.name=SparkFun Pro Micro`, `promicro` is the board ID and you have to change it in every line by adding `clp` at the end.
+So `promicro` become `promicroclp`.
 1. Change the display name, so you can later find your definition in Arduino IDE.
 Use `CLP` as a prefix, e.g. 
 ```

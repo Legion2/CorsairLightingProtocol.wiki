@@ -74,7 +74,8 @@ Use `CLP` as a prefix, e.g.
 ```
 promicroclp.name=CLP SparkFun Pro Micro
 ```
-8. Search the properties `build.vid`, `build.pid`, `build.usb_product` and replace the values with the values defined in [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt)
+8. Search the properties `build.vid`, `build.pid`, `build.usb_product`, `build.usb_manufacturer` and replace the values with the values defined in [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt).
+If they don't exist add them, like the `build.usb_manufacturer` was added in the example below.
 Result:
 ```
 ################################################################################
@@ -102,6 +103,7 @@ promicroclp.build.core=arduino:arduino
 promicroclp.build.variant=promicro
 promicroclp.build.mcu=atmega32u4
 promicroclp.build.usb_product="Lighting Node PRO"
+promicroclp.build.usb_manufacturer="Corsair"
 promicroclp.build.vid=0x1b1c
 promicroclp.build.extra_flags={build.usb_flags}
 

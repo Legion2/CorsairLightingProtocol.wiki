@@ -11,6 +11,6 @@ Fortunately this can be fixed by applying a transformation.
 The transformation can be applied by calling the function `CLP::transformLLFanToStrip` from the `FastLEDControllerUtils.h` file.
 The function must be called before `FastLED.show();`.
 The function take the FastLEDController pointer and the channel index as arguments.
-See [TransformLLFansFormatToStrip](examples/TransformLLFansFormatToStrip/TransformLLFansFormatToStrip.ino) for the code of a complete example.
+See [TransformLLFansFormatToStrip](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/TransformLLFansFormatToStrip/TransformLLFansFormatToStrip.ino) for the code of a complete example.
 
 If this function is used with scale and repeat function on the same LED channel `CLP::transformLLFanToStrip` must be called first.

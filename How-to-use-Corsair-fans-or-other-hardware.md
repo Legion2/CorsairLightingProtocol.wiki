@@ -9,4 +9,5 @@ To help you here is a table of known protocols of corsair hardware:
 | LL fan | WS2812B | GRB | 16 |
 | HD fan | WS2812B | GRB | 12 |
 | ML fan | WS2812B | GRB | 4  |
+| QL fan | WS2812B | GRB | 34 |
 | Corsair RGB Strip | WS2812B | GRB | 10 |

@@ -11,3 +11,22 @@ To help you here is a table of known protocols of corsair hardware:
 | ML fan | WS2812B | GRB | 4  |
 | QL fan | WS2812B | GRB | 34 |
 | Corsair RGB Strip | WS2812B | GRB | 10 |
+
+## RGB Controller
+
+| RGB Controller | USB VID | USB PID | USB Product | Features |
+|---|---|---|---| --- |
+| Lighting Node PRO | 1b1c | 0c0b | Lighting Node PRO | lighting
+| Lighting Node PRO (bootloader) | 1b1c | 0c0c |  |  |
+| Commander PRO | 1b1c | 0c10 | Commander PRO | lighting, temperature, fans |
+| Commander PRO (bootloader) | 1b1c | 0c11 |  |
+| Corsair One | 1b1c | 0c14 |  | lighting, temperature, fans |
+| H115i PLATINUM | 1b1c | 0c17 |  | lighting, temperature, fans |
+| H100i PLATINUM | 1b1c | 0c18 |  | lighting, temperature, fans |
+| H100i PLATINUM SE | 1b1c | 0c19 |  | lighting, temperature, fans |
+| LIGHTING NODE CORE | 1b1c | 0c1a |  | lighting |
+| LIGHTING NODE CORE (bootloader) | 1b1c | 0c1b |  | |
+| LS100 STARTER KIT | 1b1c | 0c1e |  | lighting |
+| LS100 STARTER KIT (bootloader) | 1b1c | 0c1f |  | |
+
+Most information found by trying out some id ranges.

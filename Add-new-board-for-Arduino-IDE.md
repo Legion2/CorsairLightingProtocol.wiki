@@ -1,8 +1,11 @@
 This wiki explains how to use the Arduino IDE to upload a sketch with the correct USB VID and PID.
 When using Visual Studio with the Visual Micro extension these IDs are set automatically, because the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt) files is used.
-Unfortunately, this file is not supported by Arduino IDE and there is no similar simple solution for the problem.
-Therefore we have to manually configure a new hardware specification.
+Unfortunately, this file is not supported by Arduino IDE.
+Custom boards definitions must be used in order to change the USB VID and PID.
+The [Corsair Lighting Protocol Boards project](https://github.com/Legion2/CorsairLightingProtocolBoards) contains definitions for common boards.
+But not all boards are provided by that project, therefore we have to manually configure our boards that are not supported.
 
+1. First check your board is not supported by [Corsair Lighting Protocol Boards project](https://github.com/Legion2/CorsairLightingProtocolBoards)
 1. Open Arduino IDE > File > Preferences, click on the `...preferences.txt` link at the bottom of the window (the explorer should open the directory)
 1. Navigate from that directory to `packages/{vendor}/hardware/{architecture}/{version}/` of the board you want to upload to.
 In case of Arduino Uno or Mega with Hoodloader, `HoodLoader2` is the vendor.
@@ -11,7 +14,8 @@ You can find your board by the display name.
 1. Copy the whole definition of the board (with all configuration options).
 In case of an Arduino Uno or Mega use the board with id "HoodLoader2atmega16u2".
 For example the whole definition of a "SparkFun Pro Micro" looks like this:
-```
+
+```Properties
 ################################################################################
 ################################## Pro Micro ###################################
 ################################################################################
@@ -64,20 +68,21 @@ promicro.menu.cpu.16MHzatmega32U4.build.f_cpu=16000000L
 promicro.menu.cpu.16MHzatmega32U4.bootloader.extended_fuses=0xCB
 promicro.menu.cpu.16MHzatmega32U4.bootloader.file=caterina/Caterina-promicro16.hex
 ```
-5. Create a new file named `boards.local.txt` in the same directory and paste in the definition you just copied.
+6. Create a new file named `boards.local.txt` in the same directory and paste in the definition you just copied.
 1. Now edit this file and change the board ID of the definition.
 The board ID is the prefix in every property name.
 For example in `promicro.name=SparkFun Pro Micro`, `promicro` is the board ID and you have to change it in every line by adding `clp` at the end.
 So `promicro` become `promicroclp`.
 1. Change the display name, so you can later find your definition in Arduino IDE.
 Use `CLP` as a prefix, e.g. 
-```
+
+```Properties
 promicroclp.name=CLP SparkFun Pro Micro
 ```
-8. Search the properties `build.vid`, `build.pid`, `build.usb_product`, `build.usb_manufacturer` and replace the values with the values defined in [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt).
+9. Search the properties `build.vid`, `build.pid`, `build.usb_product`, `build.usb_manufacturer` and replace the values with the values defined in [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt).
 If they don't exist add them, like the `build.usb_manufacturer` was added in the example below.
 Result:
-```
+```Properties
 ################################################################################
 ################################## Pro Micro ###################################
 ################################################################################
@@ -131,7 +136,7 @@ promicroclp.menu.cpu.16MHzatmega32U4.build.f_cpu=16000000L
 promicroclp.menu.cpu.16MHzatmega32U4.bootloader.extended_fuses=0xCB
 promicroclp.menu.cpu.16MHzatmega32U4.bootloader.file=caterina/Caterina-promicro16.hex
 ```
-9. (optional) set a `SERIAL_NUMBER` like in the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt) file
+10. (optional) set a `SERIAL_NUMBER` like in the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/dev/examples/LightingNodePRO/board.txt) file
 1. Close all open Arduino IDE windows (it is important that the Arduino IDE is restarted after the boards definition file changed)
 1. Now open your sketch with the Arduino IDE
 1. Select the the board we just created(that with the prefix "CLP")
@@ -139,5 +144,5 @@ promicroclp.menu.cpu.16MHzatmega32U4.bootloader.file=caterina/Caterina-promicro1
 1. Upload the sketch
 1. Open the Windows settings -> devices -> connected devices.
 Somewhere in the list of devices there should be a device called "Lighting Node PRO".
-If not, you can open a [support-Issue](https://github.com/Legion2/CorsairLightingProtocol/issues/new?template=tech-support.md).
+If not, you can open a [support-Issue](https://github.com/Legion2/CorsairLightingProtocol/issues/new?template=support.md).
 Now the board should show up in iCUE as Lighting Node PRO.

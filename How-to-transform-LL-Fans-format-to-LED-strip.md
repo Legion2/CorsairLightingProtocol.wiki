@@ -9,7 +9,7 @@ Fortunately this can be fixed by applying a transformation.
 ## Configure the transformation
 
 The transformation can be applied by calling the function `CLP::transformLLFanToStrip` from the `FastLEDControllerUtils.h` file.
-The function must be called before `FastLED.show();`.
+The function must be called in the `onUpdateHook` callback.
 The function take the FastLEDController pointer and the channel index as arguments.
 See [TransformLLFansFormatToStrip](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/TransformLLFansFormatToStrip/TransformLLFansFormatToStrip.ino) for the code of a complete example.
 

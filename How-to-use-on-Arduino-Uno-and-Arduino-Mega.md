@@ -14,21 +14,22 @@ HoodLoader2 is a bootloader to reprogram the ATmega16U2.
 1. read [how to use reset with HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
 1. read [how to upload sketches using HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Uploading-programs)
 
+### Install libraries and boards
+1. Use the [Library-Manager](https://www.ardu-badge.com/Corsair%20Lighting%20Protocol/ide) to install this library (Corsair Lighting Protocol).
+1. Install the [FastLED](http://fastled.io/) library.
+1. Follow [these steps](https://github.com/Legion2/CorsairLightingProtocolBoards#how-to-use-these-boards-in-arduino) to install the CLP Boards, but skip the last step and don't upload anything jet.
+
 ### Upload the Sketches
 1. exit iCUE and make sure it's not running in the background
-1. open `example/HoodLoader2UnoMegaController/HoodLoader2UnoMegaController.ino` in **Visual Studio**
-1. select `Release` as configuration, this option can be found to the left of `x86`
-1. select `HoodLoader2 Uno` / `HoodLoader2 Mega 2560` in boards menu
-1. select the COM port of your arduino
-1. hit upload to upload `HoodLoader2UnoMegaController.ino` to the IO MCU
-1. wait until the upload is confirmed in the Output window with something like:
-   > The upload process has finished.
-1. open `example/HoodLoader2CLPBridge/HoodLoader2CLPBridge.ino` in **Visual Studio**
-1. select `HoodLoader2 16u2` in boards menu
-1. select the COM port of your arduino
-1. hit upload to upload `HoodLoader2CLPBridge.ino` to the 16u2
-1. wait until the upload is confirmed in the Output window with something like:
-   > The upload process has finished.
+1. open File menu->Examples->Corsair Lighting Protocol->HoodLoader2UnoMegaController in Arduino IDE
+1. select Tools->Board->HoodLoader2 Uno/Mega 2560
+1. select the COM port of your Arduino
+1. hit upload to upload the `HoodLoader2UnoMegaController` to the IO MCU
+1. open File menu->Examples->Corsair Lighting Protocol->HoodLoader2CLPBridge
+1. select Tools->Board->CLP HoodLoader2 16u2
+1. select Tools->Device->Lighting Node PRO
+1. select the COM port of your arduino, this could have changed since you uploaded the other sketch
+1. hit upload to upload `HoodLoader2CLPBridge` to the 16u2
 
 ### Troubleshooting
 #### Upload problem?

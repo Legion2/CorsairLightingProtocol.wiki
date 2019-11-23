@@ -30,6 +30,7 @@ HoodLoader2 is a bootloader to reprogram the ATmega16U2.
 1. select Tools->Device->Lighting Node PRO
 1. select the COM port of your arduino, this could have changed since you uploaded the other sketch
 1. hit upload to upload `HoodLoader2CLPBridge` to the 16u2
+1. open iCUE
 
 ### Troubleshooting
 #### Upload problem?

@@ -11,7 +11,7 @@ To help you here is a table of known protocols of corsair hardware:
 | ML fan | WS2812B | GRB | 4  |
 | QL fan | WS2812B | GRB | 34 |
 | Corsair RGB Strip | WS2812B | GRB | 10 |
-| External Sort Strip | WS2812B | GRB | 15 |
+| External Short Strip | WS2812B | GRB | 15 |
 | External Long  Strip | WS2812B | GRB | 27 |
 
 ## RGB Controller

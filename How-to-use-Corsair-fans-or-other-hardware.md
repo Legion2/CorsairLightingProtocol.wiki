@@ -23,9 +23,6 @@ To help you here is a table of known protocols of corsair hardware:
 | Commander PRO | 1b1c | 0c10 | Commander PRO | lighting, temperature, fans |
 | Commander PRO (bootloader) | 1b1c | 0c11 |  | bootloader |
 | Corsair One | 1b1c | 0c14 | Corsair ONE | lighting, temperature, fans |
-| H115i PLATINUM | 1b1c | 0c17 |  | lighting, temperature, fans |
-| H100i PLATINUM | 1b1c | 0c18 | H100i Platinum | lighting, temperature, fans |
-| H100i PLATINUM SE | 1b1c | 0c19 |  | lighting, temperature, fans |
 | LIGHTING NODE CORE | 1b1c | 0c1a |  | lighting |
 | LIGHTING NODE CORE (bootloader) | 1b1c | 0c1b |  | bootloader |
 | LS100 STARTER KIT | 1b1c | 0c1e | LS100 Smart Lighting Controller | lighting |

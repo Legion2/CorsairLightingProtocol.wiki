@@ -2,6 +2,7 @@ Arduino Uno and Arduino Mega are based on an **ATmega328** and **ATmega16U2**, y
  1. VID and PID can be changed
  2. new USB Endpoint can be defined
  3. HID Reports can be send and received
+
 Nothing of that can be done with the normal Arduino Uno and Mega, because you can not program the ATmega16U2.
 
 To change this [HoodLoader2](https://github.com/NicoHood/HoodLoader2) must be used.
@@ -10,14 +11,22 @@ HoodLoader2 is a bootloader to reprogram the ATmega16U2.
 **If anything goes wrong while burning the HoodLoader2 bootloader you can 'brick' your Arduino. It's up to you to decide what to do with your Arduino.**
 
 ### Setup HoodLoader2 on Arduino
-1. follow [the instructions](https://github.com/NicoHood/HoodLoader2/wiki/Hardware-Installation) carefully to install HoodLoader2
+1. Burn the HoodLoader2 bootloader on your Arduino.
+   You can find the instructions in the [HoodLoader2 Wiki](https://github.com/NicoHood/HoodLoader2/wiki/Hardware-Installation).
+1. Verify that HoodLoader2 bootloader was correctly installed.
+   See [Verify-installation](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation).
 1. read [how to use reset with HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
 1. read [how to upload sketches using HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Uploading-programs)
 
 ### Install libraries and boards
-1. Use the [Library-Manager](https://www.ardu-badge.com/Corsair%20Lighting%20Protocol/ide) to install this library (Corsair Lighting Protocol).
-1. Install the [FastLED](http://fastled.io/) library.
-1. Follow [these steps](https://github.com/Legion2/CorsairLightingProtocolBoards#how-to-use-these-boards-in-arduino) to install the CLP Boards, but skip the last step and don't upload anything jet.
+1. Use the Arduino IDE Library-Manager to install the libraries.
+   Open the Library-Manager in Arduino IDE via Tools->Manage Libraries...
+1. Search for "Corsair Lighting Protocol" and install the Corsair Lighting Protocol library.
+1. Search for "FastLED" in the Library-Manager and install the FastLED library.
+1. Install the [CLP Boards](https://github.com/Legion2/CorsairLightingProtocolBoards).
+   They can be installed by following the [CLP Boards installation guide](https://github.com/Legion2/CorsairLightingProtocolBoards#how-to-use-these-boards-in-arduino).
+1. Install the HoodLoader2 Boards.
+   They can be installed by following the [Software Installation guide](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation).
 
 ### Upload the Sketches
 1. exit iCUE and make sure it's not running in the background

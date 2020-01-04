@@ -1,18 +1,16 @@
-This wiki explains how to use the Arduino IDE to upload a sketch with the correct USB VID and PID.
-When using Visual Studio with the Visual Micro extension these IDs are set automatically, because the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt) files is used.
+This wiki explains how to add new boards to Arduino IDE to upload a sketch with the correct USB VID and PID.
+When using Visual Studio with the Visual Micro extension these IDs can be set in the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt) files.
 Unfortunately, this file is not supported by Arduino IDE.
 Custom boards definitions must be used in order to change the USB VID and PID.
 The [Corsair Lighting Protocol Boards project](https://github.com/Legion2/CorsairLightingProtocolBoards) contains definitions for common boards.
 But not all boards are provided by that project, therefore we have to manually configure our boards that are not supported.
 
 1. First check your board is not supported by [Corsair Lighting Protocol Boards project](https://github.com/Legion2/CorsairLightingProtocolBoards)
-1. Open Arduino IDE > File > Preferences, click on the `...preferences.txt` link at the bottom of the window (the explorer should open the directory)
+1. Open Arduino IDE->File->Preferences, click on the `...preferences.txt` link at the bottom of the window (the explorer should open the directory)
 1. Navigate from that directory to `packages/{vendor}/hardware/{architecture}/{version}/` of the board you want to upload to.
-In case of Arduino Uno or Mega with Hoodloader, `HoodLoader2` is the vendor.
 1. Open the `boards.txt` file located in this directory and find the definition of your board.
 You can find your board by the display name.
 1. Copy the whole definition of the board (with all configuration options).
-In case of an Arduino Uno or Mega use the board with id "HoodLoader2atmega16u2".
 For example the whole definition of a "SparkFun Pro Micro" looks like this:
 
 ```Properties
@@ -136,13 +134,12 @@ promicroclp.menu.cpu.16MHzatmega32U4.build.f_cpu=16000000L
 promicroclp.menu.cpu.16MHzatmega32U4.bootloader.extended_fuses=0xCB
 promicroclp.menu.cpu.16MHzatmega32U4.bootloader.file=caterina/Caterina-promicro16.hex
 ```
-10. (optional) set a `SERIAL_NUMBER` like in the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/dev/examples/LightingNodePRO/board.txt) file
-1. Close all open Arduino IDE windows (it is important that the Arduino IDE is restarted after the boards definition file changed)
+10. Close all open Arduino IDE windows (it is important that the Arduino IDE is restarted after the boards definition file changed)
 1. Now open your sketch with the Arduino IDE
 1. Select the the board we just created(that with the prefix "CLP")
 1. Configure the board and select the Port for uploading
 1. Upload the sketch
-1. Open the Windows settings -> devices -> connected devices.
+1. Open the Windows settings->devices->connected devices.
 Somewhere in the list of devices there should be a device called "Lighting Node PRO".
 If not, you can open a [support-Issue](https://github.com/Legion2/CorsairLightingProtocol/issues/new?template=support.md).
 Now the board should show up in iCUE as Lighting Node PRO.

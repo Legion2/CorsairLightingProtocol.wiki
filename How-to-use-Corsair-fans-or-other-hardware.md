@@ -22,10 +22,13 @@ To help you here is a table of known protocols of corsair hardware:
 | Lighting Node PRO (bootloader) | 1b1c | 0c0c |  | bootloader |
 | Commander PRO | 1b1c | 0c10 | Commander PRO | lighting, temperature, fans |
 | Commander PRO (bootloader) | 1b1c | 0c11 |  | bootloader |
-| Corsair One | 1b1c | 0c14 | Corsair ONE | lighting, temperature, fans |
 | LIGHTING NODE CORE | 1b1c | 0c1a |  | lighting |
 | LIGHTING NODE CORE (bootloader) | 1b1c | 0c1b |  | bootloader |
 | LS100 STARTER KIT | 1b1c | 0c1e | LS100 Smart Lighting Controller | lighting |
 | LS100 STARTER KIT (bootloader) | 1b1c | 0c1f |  | bootloader |
+| 1000D OBSIDIAN | 1b1c | 1d00 |  | lighting, temperature, fans |
+| 1000D OBSIDIAN (bootloader) | 1b1c | 1d01 |  | bootloader |
+| SPEC-OMEGA RGB | 1b1c | 1d04 |  | lighting |
+| SPEC-OMEGA RGB (bootloader) | 1b1c | 1d05 |  | bootloader |
 
 Most information found by trying out some id ranges.

@@ -8,12 +8,22 @@ But the following you have to consider when using Visual Studio as IDE:
 - Installing libraries can be done with the integrated [Library-Manager](https://www.visualmicro.com/page/User-Guide.aspx?doc=Library-Manager.html#)
 - When compiling with Visual Studio use the "Release" [configuration](https://github.com/MicrosoftDocs/visualstudio-docs/blob/master/docs/debugger/how-to-set-debug-and-release-configurations.md#change-the-build-configuration)
 - For debugging don't use the integrated debugger of Visual Studio, as it will most likely break the USB communication.
-- Don't forget to include a [board.txt](https://github.com/Legion2/CorsairLightingProtocol/tree/dev/examples/LightingNodePRO/board.txt) in the root directory of your sketch, if you don't use the CLP Boards.
+- Don't forget to include a `board.txt` file in the root directory of your sketch, if you don't use the CLP Boards.
+
+example of a `board.txt` file:
+```properties
+# build properties for LightingNodePRO
+
+build.vid=0x1b1c
+build.pid=0x0c0b
+build.usb_product="Lighting Node PRO"
+build.usb_manufacturer="Corsair"
+```
 
 ## Debugging
 Use Serial Monitor and upload the sketch with the Debug mode enabled.
 To enable the Debug mode, add the following line to the `board.txt`:
-```
+```properties
 build.extra_flags={build.usb_flags} -DDEBUG
 ```
 If the `board.txt` file already contains `build.extra_flags` add ` -DDEBUG` to the end of the line and remove the `#` at the beginning of the line if there is one.

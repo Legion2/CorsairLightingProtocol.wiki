@@ -1,5 +1,5 @@
 This wiki explains how to add new boards to Arduino IDE to upload a sketch with the correct USB VID and PID.
-When using Visual Studio with the Visual Micro extension these IDs can be set in the [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt) files.
+When using [[Visual Studio with the Visual Micro extension|How-to-develop-with-Visual-Studio]] these IDs can be set in the `board.txt` files.
 Unfortunately, this file is not supported by Arduino IDE.
 Custom boards definitions must be used in order to change the USB VID and PID.
 The [Corsair Lighting Protocol Boards project](https://github.com/Legion2/CorsairLightingProtocolBoards) contains definitions for common boards.
@@ -77,7 +77,7 @@ Use `CLP` as a prefix, e.g.
 ```Properties
 promicroclp.name=CLP SparkFun Pro Micro
 ```
-9. Search the properties `build.vid`, `build.pid`, `build.usb_product`, `build.usb_manufacturer` and replace the values with the values defined in [board.txt](https://github.com/Legion2/CorsairLightingProtocol/blob/master/examples/LightingNodePRO/board.txt).
+9. Search for the properties `build.vid`, `build.pid`, `build.usb_product`, `build.usb_manufacturer` and replace the values with the values found in the [[RGB Controller Table|How-to-use-Corsair-fans-or-other-hardware]].
 If they don't exist add them, like the `build.usb_manufacturer` was added in the example below.
 Result:
 ```Properties
@@ -136,7 +136,7 @@ promicroclp.menu.cpu.16MHzatmega32U4.bootloader.file=caterina/Caterina-promicro1
 ```
 10. Close all open Arduino IDE windows (it is important that the Arduino IDE is restarted after the boards definition file changed)
 1. Now open your sketch with the Arduino IDE
-1. Select the the board we just created(that with the prefix "CLP")
+1. Select the the board we just created (that with the prefix "CLP")
 1. Configure the board and select the Port for uploading
 1. Upload the sketch
 1. Open the Windows settings->devices->connected devices.

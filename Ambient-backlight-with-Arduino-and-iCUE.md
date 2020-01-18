@@ -1,5 +1,3 @@
-# Ambient backlight with Arduino and iCUE
-
 ![backlight](images/backlight.jpg)
 
 Wanted a more depth and ambient experience in gaming and watching movies.

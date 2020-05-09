@@ -39,3 +39,7 @@ The fan controller updates the speed of the fans depending on the temperature an
 fanController.updateFans();
 ```
 Call the `updateFans` function of the led controller in the `loop` function.
+
+The measurement of the PSU rail voltage for display in iCUE is currently not implemented by this library.
+You can implement the feature by yourself if you have a good reference voltage to reliable determine the voltage on an input pin.
+The measured voltage should be returned by [these functions](https://github.com/Legion2/CorsairLightingProtocol/blob/dev/examples/CommanderPRO/ThermistorTemperatureController.cpp#L53-L63) in `mV`.

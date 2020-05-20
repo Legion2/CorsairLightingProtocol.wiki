@@ -31,4 +31,11 @@ To help you here is a table of known protocols of corsair hardware:
 | SPEC-OMEGA RGB | 1b1c | 1d04 |  | lighting |
 | SPEC-OMEGA RGB (bootloader) | 1b1c | 1d05 |  | bootloader |
 
+| RGB Controller | Number channels | Max iCUE LEDs per channel | Max iCUE LEDs total |
+|---|---|---|---|
+| Lighting Node PRO | 2 | 96/96 | 192 |
+| Commander PRO | 2 | 96/96 | 192 |
+| Lighting Node CORE | 1 | 204 | 204 |
+| LS100 | 2 | 135/54 | 189 |
+
 Most information found by trying out some id ranges.

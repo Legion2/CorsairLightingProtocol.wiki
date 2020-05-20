@@ -7,3 +7,7 @@
 1. Upload your sketch
 1. While the upload is in progress, reset the Pro Micro to bootloader
 1. If the upload fails, retry the last two steps, the timing is very important
+
+# I get the error `'CorsairLightingProtocolHID' does not name a type; did you mean 'CorsairLightingProtocolSerial'?`
+
+Look at step 2 of the [Getting Started](https://github.com/Legion2/CorsairLightingProtocol#create-a-lighting-node-pro), and make sure you have selected a CLP Board before compiling.

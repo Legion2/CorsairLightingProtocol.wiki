@@ -12,7 +12,7 @@
 
 Look at step 2 of the [Getting Started](https://github.com/Legion2/CorsairLightingProtocol#create-a-lighting-node-pro), and make sure you have selected a **CLP** Board before compiling.
 
-## I' getting the error `panic: runtime error: invalid memory address or nil pointer dereference`
+## I'm getting the error `panic: runtime error: invalid memory address or nil pointer dereference`
 
 Make sure you have installed [CLP Boards](https://github.com/Legion2/CorsairLightingProtocolBoards) **and** the original board you are uploading to, e.g.  [SparkFun Boards](https://github.com/sparkfun/Arduino_Boards#installation-instructions).
 Go to the CLP Boards documentation to find the links to all the supported boards you may need to install.

@@ -2,7 +2,7 @@ If you have complex setup of lighting channels with different segments and segme
 With the function you can define segments like a "Short Strip" with 15 leds or normal strips with 10 leds and scale them to any number of leds you want.
 
 
-First the different segments of the channel must be defined.
+The scaling must be defined in an `onUpdateHook`. First the different segments of the channel must be defined.
 Therefore create a `SegmentScaling` array and define all segments in the order they are connected to the channel.
 Each `SegmentScaling` consists out of the length of the segment in iCUE and the size to which it should be scaled.
 After defining all `SegmentScaling`'s call the `scaleSegments` function and pass the LEDController as first argument.

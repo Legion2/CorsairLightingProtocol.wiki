@@ -16,3 +16,7 @@ Look at step 2 of the [Getting Started](https://github.com/Legion2/CorsairLighti
 
 Make sure you have installed [CLP Boards](https://github.com/Legion2/CorsairLightingProtocolBoards) **and** the original board you are uploading to, e.g.  [SparkFun Boards](https://github.com/sparkfun/Arduino_Boards#installation-instructions).
 Go to the CLP Boards documentation to find the links to all the supported boards you may need to install.
+
+## The upload worked just fine, but iCUE does not detect the device.
+
+Make sure you have installed and selected the CLP Boards in Arduino IDE before uploading the code. See the second step in the [setup guide](https://github.com/Legion2/CorsairLightingProtocol#create-a-lighting-node-pro).
